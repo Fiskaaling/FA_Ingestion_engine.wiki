@@ -1,1 +1,1 @@
-Her er enn rættuliga tómt, men tað skal nokk koma
+Fiskaaling
